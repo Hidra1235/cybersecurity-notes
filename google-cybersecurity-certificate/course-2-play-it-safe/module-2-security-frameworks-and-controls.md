@@ -1,0 +1,10 @@
+# Module 2: Security frameworks and controls
+
+## Frameworks
+- A framework is a plan that is put in place to protect against threats and vulnerabilities. A security framework helps an organisation to create its own security policies. This framework contains virtual and physical threats, like accessing a building requiring a key card to enter. That's where employee training takes place for all the employees to prevent any sort of attack. 
+
+## Controls
+- Controls are used to reduce a specific type of risk and it has three types : 
+- Encryption is what transforms plaintext into ciphertext. This ensures that data or personal information is secured and not intercepted by a threat.
+- Authentication is when a user accesses a website or some sort of thing by confirming their identity. The best practice for authentication is implementing multi-factor authentication, or MFA. This confirms that the user is the one who is supposed to have access. The user can either provide a security code or biometrics (fingerprint, voice, or face scan). For voice, there is an attack called vishing that an attacker uses to obtain sensitive information.
+- Authorization is granting access to specific resources within a system where that person has permission to access a resource.
