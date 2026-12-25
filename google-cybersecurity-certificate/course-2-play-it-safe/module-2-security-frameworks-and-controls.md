@@ -14,3 +14,21 @@ The CIA triad is essentiel to better the organization security posture and it co
  - Confidentiality : Is making sure that only authorized user can access specific assets or data 
  - Integrity : Is the idea that the data is correct and authentic. This can be applied by using encryption algorithms.
  - Availability : Is to keep data accessible to those who are authorized to access it. 
+
+
+
+ ## Nist CSF  
+A security framework that helps organization to manage risks and handle incident and it contains 5 functions : 
+- Identify : Is to manage cybersecurity risks.  
+- Protect : Is the strategy used to mitigate cybersecurity threats. 
+- Detect : Is to identify potential security incidents and improving monitoring capabilities. 
+- Respond : Is the procedure to contain, neutralize, analyse and security incidents and implement imporovements.
+- Recover : Is the process of returning affected systems back to normal operation.
+
+## OWASP principles 
+- Minimize attack surface area
+- Principle of least privilege
+- Defense in depth
+- Separation of duties
+- Keep security simple
+- Fix security issues correctly
